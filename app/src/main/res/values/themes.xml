@@ -1,0 +1,9 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.ARvision" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/artex_purple</item>
+        <item name="colorPrimaryDark">@color/artex_purple_dark</item>
+        <item name="colorAccent">@color/artex_purple</item>
+        <item name="android:statusBarColor">@color/artex_purple_dark</item>
+        <item name="android:windowLightStatusBar" tools:targetApi="m">false</item>
+    </style>
+</resources>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ARTEX servers are often deployed as plain HTTP on a private/cloud host
+  without a TLS certificate (see the project's own README, which documents
+  binding over plain :8787). This config allows cleartext (HTTP) traffic for
+  any host so the app can reach such a deployment, while still allowing a
+  future HTTPS-fronted deployment to work unchanged.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

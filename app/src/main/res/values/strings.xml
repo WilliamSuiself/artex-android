@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">ARvision</string>
+    <string name="menu_settings">Server settings</string>
+    <string name="menu_reload">Reload</string>
+    <string name="menu_back">Back</string>
+    <string name="dialog_title">ARTEX server address</string>
+    <string name="dialog_hint">e.g. http://192.168.1.10:8787</string>
+    <string name="dialog_save">Save and connect</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="preset_local">Local (same network, 127.0.0.1:8787)</string>
+    <string name="setup_required_title">No server configured</string>
+    <string name="setup_required_message">Enter the address of your self-hosted ARTEX server to get started.</string>
+    <string name="load_error_title">Could not connect to the ARTEX server</string>
+    <string name="load_error_retry">Retry</string>
+    <string name="ssl_warning_title">Untrusted certificate</string>
+    <string name="ssl_warning_message">The server\'s TLS certificate could not be verified. Only continue if you trust this server and recognize the address.</string>
+    <string name="ssl_warning_proceed">Continue anyway</string>
+    <string name="ssl_warning_cancel">Cancel</string>
+</resources>
