@@ -10,3 +10,8 @@
 .cxx/
 local.properties
 **/build/
+
+# Phone relay secrets — never commit real tunnel/auth credentials.
+phone-mcp/frpc.toml
+phone-mcp/*.log
+phone-mcp/credentials.txt

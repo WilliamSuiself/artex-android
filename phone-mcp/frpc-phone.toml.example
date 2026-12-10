@@ -1,0 +1,35 @@
+# frp client config for the relay phone.
+#
+# Copy this to frpc.toml on the phone (inside Termux) and fill in the values
+# for your own frp server (frps) — typically the same host as your ARTEX
+# server, or a dedicated relay host. Never commit the filled-in file: it
+# contains your frps auth token and SOCKS5 credentials.
+
+serverAddr = "YOUR_FRPS_HOST_OR_IP"
+serverPort = 7000
+auth.method = "token"
+auth.token = "YOUR_FRPS_TOKEN"
+log.to = "frpc.log"
+log.level = "info"
+
+# Optional: exposes a SOCKS5 proxy through the phone's network connection,
+# so the ARTEX server (or an agent/tool running there) can route traffic
+# through the phone — e.g. to reach a Wi-Fi network only the phone is on.
+# Omit this block if you only want the MCP tools below.
+[[proxies]]
+name = "lan-socks5"
+type = "tcp"
+remotePort = 7001
+[proxies.plugin]
+type = "socks5"
+username = "YOUR_SOCKS5_USERNAME"
+password = "YOUR_SOCKS5_PASSWORD"
+
+# Forwards the phone's local MCP server (see phone_mcp_server.py) to the
+# frps host, so ARTEX (which may be elsewhere on the internet) can reach it.
+[[proxies]]
+name = "phone-mcp"
+type = "tcp"
+localIP = "127.0.0.1"
+localPort = 8899
+remotePort = 7002
